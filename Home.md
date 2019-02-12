@@ -23,8 +23,27 @@ We propose for your consideration a new WAI-ARIA attribute tentatively named ari
 ## aria-SSML
 We have been experimenting with different approaches over the past several years and settled on the JSON approach, tested using a data attribute, data-ssml. The data-ssml attribute can be applied to HTML elements containing textual content. The attribute value is a JSON structure which contains the SSML function (e.g., “say-as”) and any required property-value pairs needed to fully specify the function. While we could propose simply standardizing on a data-attribute, we believe the importance of seeking AT support argues for moving this forward as an ARIA attribute.
 
-### Examples
-
-####say-as
-
-`The angle <span aria-ssml='{"say-as" : {"interpret-as":"characters"}}'>CAB</span> is 30 degrees.`
+#### `say-as`
+```javascript
+The angle <span aria-ssml='{"say-as" : {"interpret-as":"characters"}}'>CAB</span> is 30 degrees.
+````
+#### `phoneme`
+```javascript
+The words <span aria-ssml='{"phoneme": {"ph":"ˈkɔɹdəˌneɪt/"}}'>coordinate</span> and 
+<span aria-ssml='{"phoneme": {"ph":"ˈkɔɹdənɪt"}}'>coordinate</span> have different meanings.
+````  
+#### `break`
+````javascript
+The point <span aria-ssml='{"break":{"time":"250ms"}}'></span>
+<span aria-ssml='{"say-as" : {"interpret-as":"characters"}}'>x,y</span> is on the coordinate plane.
+````
+#### `sub`
+````javascript
+1 <span aria-ssml='{"sub": {"alias":"pico meter"}}'>pm</span> is equal to one trillionth of a meter.
+````
+#### `emphasis`
+````javascript
+You <strong><span aria-ssml='{"emphasis": {"level":"strong"}}'>must</span></strong> answer 
+all questions in order to continue.
+````
+Note in this last example, the `aria-ssml` attribute could have been placed on the `strong` element.
