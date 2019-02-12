@@ -186,7 +186,7 @@ SSMLTool is a demonstrator for examining data-SSML support using the W3C Web Spe
 
 This code is made available "as is" for demonstration purposes, and not intended as a specific proposed method of implementing SSML support in HTML.
 
-A live version is available at [http://www.ets-research.org/ia11ylab/ssmltool/]
+A live version is available at [ http://www.ets-research.org/ia11ylab/ssmltool/ ]
 
 *Note* that you will need to have an SSML aware synthesizer available on Windows, or be running on MacOS where we map common SSML features to their equivalents in the MacOS TTS.
 
