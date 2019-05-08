@@ -194,9 +194,9 @@ Tested on Windows with Chrome and FireFox using Ivona TTS, and Windows 10 Edge w
 
 ## Timeline
 Pronunciation TF want to make a publication every three months if possible.
-* Publish gap-analysis document as FPWG (First Public Working Draft) at August
-* Publish use-cases document as FPWG (First Public Working Draft) at August
-* Publish user-scenarios document as FPWG (First Public Working Draft) at July
+* Review documents by staff contact: August 16, 2019
+* Issue CFC: August 21, 2019
+* Publish document as FPWG (First Public Working Draft): September10, 2019 
 
 
 ## Key actions
