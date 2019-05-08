@@ -193,7 +193,11 @@ A live version is available at [ http://www.ets-research.org/ia11ylab/ssmltool/ 
 Tested on Windows with Chrome and FireFox using Ivona TTS, and Windows 10 Edge with Microsoft TTS.  Also on MacOS with Chrome and Safari using the native Mac OS TTS engine, with a custom mapping of SSML to the native Apple TTS commands.
 
 ## Timeline
-we want to make a publication every two months if possible.
+Pronunciation TF want to make a publication every three months if possible.
+* Publish gap-analysis document as FPWG (First Public Working Draft) at August
+* Publish use-cases document as FPWG (First Public Working Draft) at August
+* Publish user-scenarios document as FPWG (First Public Working Draft) at July
+
 
 ## Key actions
 
