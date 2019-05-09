@@ -3,9 +3,9 @@
 The objective of the Presentation Task Force is to develop normative specifications and best practices guidance collaborating with other W3C groups as appropriate, to provide for proper pronunciation in HTML content when using text to speech (TTS) synthesis.
 
 ## SSML required for Educational Assessments
-Accurate, consistent pronunciation and presentation of content is an essential requirement in education, especially in assessment. It is currently a major challenge area, and assessment vendors are looking for a standards-based solution. SSML (as well as CSS3 and PLS) has been identified as an effective solution. However, support in content and assistive technology is lacking.
+Accurate, consistent pronunciation and presentation of content is an essential requirement in education, especially in assessment. It is currently a major challenge area, and assessment vendors are looking for a standards-based solution. <abbr title="Speech Synthesis Markup Language">SSML</abbr> (as well as CSS3 and PLS) has been identified as an effective solution. However, support in content and assistive technology is lacking.
 
-We have identified the following SSML features as being critical for implementation:
+We have identified the following <abbr title="Speech Synthesis Markup Language">SSML</abbr> features as being critical for implementation:
 
 * say-as
 * phoneme
