@@ -202,4 +202,4 @@ Pronunciation TF want to make a publication every three months if possible.
 ## Key actions
 
 
-Questions? Please write Mark Hakkinen (mhakkinen@ets.org) Or Irfan Ali (iali@ets.org)
+Questions? Please write Mark Hakkinen (mhakkinen@ets.org) or Irfan Ali (iali@ets.org)
