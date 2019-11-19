@@ -11,7 +11,7 @@ Publish gap-analysis document, user-scenarios document and use-cases document as
 
 ## Publication of zero or more revised Working Drafts
 
-Review Gap-Analysis document, user-scenarios Document, use-cases document and Technical Approach document by staff contact: January 31, 2020 <br/><br/>
-Issue CFC: Feb 15, 2020 <br/><br/>
-Publish gap-analysis document, user-scenarios document, use-cases document and Technical Approach document as revised Working Draft: Feb 18, 2020 <br/><br/>
-Publish gap-analysis document, user-scenarios document, use-cases document and Technical Approach document as CR (Candidate Recommendation): Feb 25, 2020
+Review Gap-Analysis document, user-scenarios Document, use-cases document and Technical Approach document by staff contact: February 20, 2020 <br/><br/>
+Issue CFC: March 15, 2020 <br/><br/>
+Publish gap-analysis document, user-scenarios document, use-cases document and Technical Approach document as revised Working Draft: March 20, 2020 <br/><br/>
+Publish gap-analysis document, user-scenarios document, use-cases document and Technical Approach document as CR (Candidate Recommendation): March 25, 2020
