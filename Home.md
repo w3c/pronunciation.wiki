@@ -197,6 +197,7 @@ Pronunciation TF want to make a publication every three months if possible.
 * Review documents by staff contact: August 16, 2019
 * Issue CFC: August 21, 2019
 * Publish document as FPWG (First Public Working Draft): September10, 2019 
+* Publish Technical Approach Document as FPWD : June 30, 2020
 
 
 ## Key actions
