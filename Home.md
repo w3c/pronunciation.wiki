@@ -192,13 +192,6 @@ A live version is available at [ http://www.ets-research.org/ia11ylab/ssmltool/ 
 
 Tested on Windows with Chrome and FireFox using Ivona TTS, and Windows 10 Edge with Microsoft TTS.  Also on MacOS with Chrome and Safari using the native Mac OS TTS engine, with a custom mapping of SSML to the native Apple TTS commands.
 
-## Timeline
-Pronunciation TF want to make a publication every three months if possible.
-* Review documents by staff contact: August 16, 2019
-* Issue CFC: August 21, 2019
-* Publish document as FPWG (First Public Working Draft): September10, 2019 
-* Publish Technical Approach Document as FPWD : June 30, 2020
-
 
 ## Key actions
 
