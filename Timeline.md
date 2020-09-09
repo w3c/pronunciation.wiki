@@ -3,8 +3,8 @@
 Pronunciation TF want to make a publication every three months if possible.
 
 ## Technical Approach Document (rec-track)
-* Decide Attribute model or Inline SSML by October 2020. 
-* Editor's Draft by TPAC 2020 
+* Decide Attribute model or Inline SSML by November 2020. 
+* Editor's Draft by end of November 2020 
 * FPWD by end 2020 
 * Liaison with WICG in January 2021
 * Publish updating working draft after work with WICG March 1st 2021
