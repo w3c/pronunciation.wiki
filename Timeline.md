@@ -9,8 +9,8 @@ Pronunciation TF want to make a publication every three months if possible.
 * Publish updating working draft after work with WICG June 1st 2021
 * Decide Attribute model or Inline SSML by November 2021. 
 * Publish updating working draft after decide attribute by end of Dec 2021
-* Start Wide review in May 2022
-* Publish CR in Dec 2022
+* Start Wide review in May 2023
+* Publish CR in Dec 2023
 
 ## Gap-Analysis and Use-Cases document (note-track)
 * Publish updating Working draft every three months if there are updates 
