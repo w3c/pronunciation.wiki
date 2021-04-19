@@ -1,10 +1,10 @@
 # Timeline for Pronunciation TF
 
-Pronunciation TF want to make a publication every three months if possible.
+Pronunciation TF wants to make a publication every three months if possible.
 
 ## Technical Approach Document (rec-track)
 
-* FPWD by end of March 2021 (both Attribute model and Inline SSML)
+* FPWD June 2021 (both Attribute model and Inline SSML)
 * Liaison with WICG in April 2021
 * Publish updating working draft after work with WICG June 1st 2021
 * Decide Attribute model or Inline SSML by November 2021. 
