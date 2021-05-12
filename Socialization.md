@@ -20,12 +20,17 @@ Deadline for Proposals: June 14
 
 ### CSUN 2022
 * March 12-18, 2022
-* Anaheim Marriott
+* Anaheim, California 
 
 **Call for Presentations** (https://www.csun.edu/cod/conference/sessions/)
 * Journal Track: August 19 – September 7, 2021
 * General Track: September 9 – September 28, 2021
 * Pre-Conference Workshops: August 19 – September 28, 2021
+
+### #a11yTOConf
+* Fall 2021 (Date TBC)
+* Toronto, ON, Canada
+Details TBC
 
 ## Other Possible Opportunities
 ### Inclusive Design 24 (#id24)
