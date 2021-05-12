@@ -21,12 +21,26 @@ Deadline for Proposals: June 14
 ### CSUN 2022
 * March 12-18, 2022
 * Anaheim Marriott
-Call for Presentations (https://www.csun.edu/cod/conference/sessions/)
+
+**Call for Presentations** (https://www.csun.edu/cod/conference/sessions/)
 * Journal Track: August 19 – September 7, 2021
 * General Track: September 9 – September 28, 2021
 * Pre-Conference Workshops: August 19 – September 28, 2021
 
-## Other Opportunities
+## Other Possible Opportunities
+### Inclusive Design 24 (#id24)
+* September 16, 2021
+* Online
+Call for speakers closes on June 7, 2021. (https://inclusivedesign24.org/2021/)
+
 ### Funka's Friday webinars on accessibility
 * Semi-Regular Friday Mornings (7:00 AM Eastern) (https://www.funka.com/en/we-offer/funkas-webinars-on-accessibility/)
 * contact Susanna Laurin, Funka (susana.laurin@funka.com)
+
+### Deque Accessibility Webinars (https://www.deque.com/resources/type/webinars/)
+* Random schedule
+* Contact Ryan Bateman (ryan.bateman@deque.com)
+
+### TPGi Webinars (https://www.tpgi.com/events/)
+* Random schedule
+* Contact [Need Contact Name] (info@tpgi.com)
