@@ -48,4 +48,4 @@ Call for speakers closes on June 7, 2021. (https://inclusivedesign24.org/2021/)
 
 ### TPGi Webinars (https://www.tpgi.com/events/)
 * Random schedule
-* Contact [Need Contact Name] (info@tpgi.com)
+* Contact Mike Mooney (mmooney@tpgi.com)
