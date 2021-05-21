@@ -4,7 +4,7 @@ The W3C Speech Synthesis Markup Language (SSML) is seeing growing use in consume
 
 We have worked to provide normative specifications and best practice guidance so that text-to-speech (TTS) synthesis can properly pronounce HTML content. TTS has long been used by screen readers and other assistive technologies for people with disabilities. TTS is now also widely used in popular applications such as voice assistants. Yet today there is no way for content creators to markup HTML content so it is correctly and consistently spoken by all commonly used TTS engines and operating environments. This specification is intended to fill this critical gap.
 
-We have now published a First Public Working Draft of [Specification for Spoken Presentation in HTML](https://www.w3.org/TR/spoken-html/) following several years of gap analysis, requirements enumeration, and specification development.
+We have now published a First Public Working Draft of [Specification for Spoken Presentation in HTML](https://www.w3.org/TR/spoken-html/) following several years of [gap analysis & use cases](https://www.w3.org/TR/pronunciation-gap-analysis-and-use-cases/), [user scenarios](https://www.w3.org/TR/pronunciation-user-scenarios/), and specification development.
 
 ## Background
 
