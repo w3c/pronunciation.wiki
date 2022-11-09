@@ -25,13 +25,10 @@ resolve the overlap.
 
 The 4 overlapping elements are:
 
-*       sub
-
-*       p
-
-*       mark
-
-*       sub
+* sub
+* p
+* mark      
+* sub
 
 In addition to that, I would also add:
 
@@ -39,9 +36,9 @@ In addition to that, I would also add:
 * desc is a child element of ssml audio, that also overlaps with the SVG desc (since we are talking about first-class citizens of HTML)
 * While not name conflicts, one could argue the author's confusion with semantics. Here we can consider:
 
-***
-**  ssml emphasis and HTML em
-**  ssml break and HTML br
+
+*  ssml emphasis and HTML em
+*  ssml break and HTML br
  
 
 Also consider that SVG and MathML are typically inline or block content islands, whereas common SSML usage (at least in our educational applications) is styling spoken presentation of individual words, typically occurring inline. What concerns me is the content bloat and authoring challenge of wrapping individual words with multiple elements to properly form the SSML markup.   I see this occurring a lot with MathML in HTML when used to “style” a variable occurring in the text.
