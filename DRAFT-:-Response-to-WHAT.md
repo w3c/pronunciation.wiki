@@ -1,4 +1,4 @@
-Thank you for last month's very helpful joint meeting during TPAC in Vancouver. APA is highly encouraged by our conversation and the
+Thank you for a very helpful joint meeting during TPAC in Vancouver. APA is highly encouraged by our conversation and the
 outcomes. One of those specific next steps follows below. But, first let me ask you to also thank Mike Smith, Simon Peters, and the other WHAT
 participants who joined us. I would cc them--but I don't have current emails.
 
@@ -8,25 +8,19 @@ across multiple operating environments and user agents. This is the work of our 
 
 https://www.w3.org/WAI/APA/task-forces/pronunciation/
 
-Also, the explainer document defines a standard mechanism to allow content authors to include spoken presentation guidance in HTML content. Also, it contains two identified approaches and enumerates their advantages and disadvantages.
+Also, the explainer document defines a standard mechanism to allow content authors to include spoken presentation guidance in HTML content. This document contains two identified approaches and enumerates their advantages and disadvantages.
 
 https://w3c.github.io/pronunciation/explainer/
 
-This was our second topic in Vancouver, under the title "Spoken
-Presentation" as logged here:
+This was our second topic in Vancouver, under the title "Spoken Presentation" as logged here:
 
 https://www.w3.org/2022/09/13-apa-minutes.html#t03
 
-APA would like to request WHAT consider elevating SSML to a status in
-HTML parallel to that currently provided for SVG. We believe this would
-be the most direct and productive approach for our various accessibility
-use cases, and we believe it would be beneficial for non-accessibility
-use cases as well.
+APA would like to request WHAT consider elevating SSML to a status in HTML parallel to that currently provided for SVG. We believe this would
+be the most direct and productive approach for our various accessibility use cases, and we believe it would also be beneficial for non-accessibility use cases.
 
-Our analysis indicates there are exactly 4 elements defined both by HTML
-and SSML for which we'd need to define disambiguation. We believe the
-first question should be to confirm our list. Is it correct? Or are
-there others? Once confirmed, we could take up what we might do to
+Our analysis indicates there are exactly 4 elements defined both by HTML and SSML for which we'd need to define disambiguation. We believe the
+first question should be to confirm our list. Is it correct? Or are there others? Once confirmed, we could take up what we might do to
 resolve the overlap.
 
 The 4 overlapping elements are:
@@ -39,12 +33,13 @@ The 4 overlapping elements are:
 
 *       sub
 
-I would also add:
-
+In addition to that, I would also add:
 
 * Audio is an overlapping element. The expected behavior/use is quite different, as are the attribute sets. 
 * desc is a child element of ssml audio, that also overlaps with the SVG desc (since we are talking about first-class citizens of HTML)
 * While not name conflicts, one could argue the author's confusion with semantics. Here we can consider:
+
+***
 **  ssml emphasis and HTML em
 **  ssml break and HTML br
  
