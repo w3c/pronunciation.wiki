@@ -34,7 +34,9 @@ In addition to that, I would also add:
 
 * Audio is an overlapping element. The expected behavior/use is quite different, as are the attribute sets. 
 * desc is a child element of ssml audio, that also overlaps with the SVG desc (since we are talking about first-class citizens of HTML)
-* While not name conflicts, one could argue the author's confusion with semantics. Here we can consider:
+* While not name conflicts, one could argue the author's confusion with semantics. 
+
+Here we can consider:
 
 
 *  ssml emphasis and HTML em
