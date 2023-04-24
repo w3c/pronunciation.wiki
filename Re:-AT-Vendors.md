@@ -13,4 +13,4 @@ When it comes to AT, we have two possible strategies:
 
 2. AT will parse the SSML-based pronunciation information from the DOM, directly. This approach is currently possible without additional work by others to support it. This may require significant changes in AT architecture.
 
-Please let us know which approach you prefer for your products and the users you serve. If you have any questions for our group, use our publicly-archived email list: [public-pronunciation@w3.org](mailto:public-pronunciation@w3.org).
+Please let us know which approach you prefer for your products and the users you serve. If you have any public feedback for our group, use our publicly-archived email list: [public-pronunciation@w3.org](mailto:public-pronunciation@w3.org) or [open an issue on Github](https://github.com/w3c/pronunciation/issues). If you have private feedback, you can send an email to [group-apa-chairs@w3.org](mailto:group-apa-chairs@w3.org)
