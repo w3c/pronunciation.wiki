@@ -4,7 +4,7 @@ ref: https://docs.google.com/document/d/1GzVgbwcldWAP3l6yc3KLSRy4rr_qRusEE566viu
 
 The Pronunciation Task Force (TF) has evaluated multiple approaches to pronunciation and summarized their analysis in the [Gap Analysis](https://w3c.github.io/pronunciation/gap-analysis_and_use-case/#gap-analysis). The [ARIA proposal](https://docs.google.com/document/d/1GzVgbwcldWAP3l6yc3KLSRy4rr_qRusEE566viui0_o/edit#), through an `aria-pronouce` attribute, provides an improved technique for authors to correct pronunciation and substitution.
 
-However, we believe with slight modifications, the ARIA proposal could also achieve similar results for additional, priorty features. The priority features identified by the Pronunciation TF are:
+However, we believe with slight modifications, the ARIA proposal could also achieve similar results for additional, priority features. The priority features identified by the Pronunciation TF are:
 
 - Language (covered by HTML and [RFC 5646](https://datatracker.ietf.org/doc/html/rfc5646) with possible modifications for historical variants, dialects, etc.)
 - Phonetic Pronunciation (covered by the core of the ARIA proposal)
@@ -33,7 +33,7 @@ document.pronunciationDict = {
 
 For **say-as**, the `interpret-as` value can be used to key different pronunciations. This does not address parsing of various formats, such as date or currency.
 
-```html
+```HTML
 <script>
 document.pronunciationDict = {
   "en-US": {
@@ -79,9 +79,9 @@ It's unclear, from the ARIA proposal, if `,` was keyed into the dictionary and t
 
 ## Emphasis/Whisper
 
-In the previous example (Jane Austen’s Sense and Sensibility), "THAT" should be read with emphasis. However, not only would creating such a key/value pair require a new notation for emphasis (e.g., `{{THAT}}`), any emphasized text would need to be added to the dictionary even if no pronunciation hint is needed. A SENTENCE WITH EVERY WORD HIGHLIGHTED (to quote a recent commercial), would require significant markup and thus, this probably isn't the proper technique.
+In the previous example (Jane Austen’s Sense and Sensibility), "THAT" should be read with emphasis. However, not only would creating such a key/value pair require a new notation for emphasis (e.g., `{{THAT}}`), but any emphasized text would need to be added to the dictionary even if no pronunciation hint is needed. A SENTENCE WITH EVERY WORD HIGHLIGHTED (to quote a recent commercial), would require significant markup and thus, this probably isn't the proper technique.
 
-If there were a substitution notation, like for RegExp, perhaps there could still be a solution using this proposal. It might look like this: `$emphasize': '{{$}}'` where any text wrapped with `<span aria-pronounce="$emphasize">` leaves the content unaltered. Like other voice changes (gender, age, emotion), this notation could be independant from locale and/or apply to multiple locales.
+If there were a substitution notation, like for RegExp, perhaps there could still be a solution using this proposal. It might look like this: `$emphasize': '{{$}}'` where any text wrapped with `<span aria-pronounce="$emphasize">` leaves the content unaltered. Like other voice changes (gender, age, emotion), this notation could be independent from the locale and/or apply to multiple locales.
 
 ```html
 <script>
