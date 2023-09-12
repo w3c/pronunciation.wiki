@@ -182,18 +182,18 @@ Note in this last example, the `aria-ssml` attribute could have been placed on t
 
 ## SSML Tool
 
-SSMLTool is a demonstrator for examining data-SSML support using the W3C Web Speech Synthesis API.  The tool demonstrates the basic process of consuming JSON encoded SSML contained as the attribute value of `data-ssml`. 
+SSMLTool is a demonstrator for examining data-SSML support using the W3C Web Speech Synthesis API.  The tool demonstrates the basic process of consuming JSON-encoded SSML contained as the attribute value of `data-ssml`. 
 
 This code is made available "as is" for demonstration purposes, and not intended as a specific proposed method of implementing SSML support in HTML.
 
 A live version is available at [ http://www.ets-research.org/ia11ylab/ssmltool/ ]
 
-*Note* that you will need to have an SSML aware synthesizer available on Windows, or be running on MacOS where we map common SSML features to their equivalents in the MacOS TTS.
+*Note* that you will need to have an SSML-aware synthesizer available on Windows, or be running on MacOS where we map common SSML features to their equivalents in the MacOS TTS.
 
-Tested on Windows with Chrome and FireFox using Ivona TTS, and Windows 10 Edge with Microsoft TTS.  Also on MacOS with Chrome and Safari using the native Mac OS TTS engine, with a custom mapping of SSML to the native Apple TTS commands.
+Tested on Windows with Chrome and Firefox using Ivona TTS, and Windows 10 Edge with Microsoft TTS.  Also on MacOS with Chrome and Safari using the native Mac OS TTS engine, with a custom mapping of SSML to the native Apple TTS commands.
 
 
 ## Key actions
 
 
-Questions? Please write Mark Hakkinen (mhakkinen@ets.org) or Irfan Ali (irfan79@gmail.com)
+Questions? Please write Mark Hakkinen (mhakkinen@ets.org) or Irfan Ali (irfan.ali@blackRock.com)
