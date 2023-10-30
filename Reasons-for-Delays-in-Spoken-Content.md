@@ -21,7 +21,7 @@ A table in an HTML document is intended to concisely allow a group of categorize
 
 ### Mathematical Content
 
-When speaking mathematical content we often add extra delays to clearly disambiguate the parts of the content and to provide some time for the parts of the content to be understand by the listener. If I am speaking a linear requestions such as "4x + 3 = 19" it is desirable that the "4x" and the "3" be separated with some extra time to assist with comprehension of the values versus being spoken as quickly as possible by a speech engine. Likewise, certain mathematical symbols lend themselves to both additional verbiage as well as delays during speech such as when using fractions. "4/3" might be spoken as "4 3rds", "4 over 3", "4 divided by 3" ... etc. and a short delay after the "4" is preferable.
+When speaking mathematical content we often add extra delays to clearly disambiguate the parts of the content and to provide some time for the parts of the content to be understand by the listener. If I am speaking a linear requestions such as "4x + 3 = 19" it is desirable that the "4x" and the "3" be separated with some extra time to assist with comprehension of the values versus being spoken as quickly as possible by a speech engine. Likewise, certain mathematical symbols lend themselves to both additional verbiage as well as delays during speech such as when using fractions. "20/3" might be spoken as "20 3rds", "20 over 3", "20 divided by 3" ... etc. and a short delay after the "20" is preferable.
 
 ## Contextual Cues
 
