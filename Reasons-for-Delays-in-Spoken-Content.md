@@ -33,3 +33,4 @@ Speaking the numbers as quickly as possible is definitely not how a person would
 
 A scary or spooky story might also require delays. Often after a chilling thought it revealed in such a story a delay might be used to allow it to have time to sink in for the listener.
 
+NOTE: disambiguation where one group gets information the other can't get without pausing/break.
