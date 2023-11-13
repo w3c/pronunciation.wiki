@@ -55,4 +55,5 @@ ideas from https://www.thoughtco.com/pause-speech-and-writing-1691492 ?
 Provided audio, student applies punctuation to convey correct meaning.
 
 > A woman without her man is nothing
+
 > A woman: without her, Man is nothing.
