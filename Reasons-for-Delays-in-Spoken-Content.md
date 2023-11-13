@@ -66,3 +66,5 @@ Provided audio, student applies punctuation to convey correct meaning.
 > A woman without her man is nothing
 
 > A woman: without her, Man is nothing.
+
+NOTE: add examples (and categorize them) from https://www.thoughtco.com/syntactic-ambiguity-grammar-1692179
