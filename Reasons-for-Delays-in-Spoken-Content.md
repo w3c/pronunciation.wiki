@@ -50,3 +50,9 @@ ideas from https://www.thoughtco.com/pause-speech-and-writing-1691492 ?
 
 > Last night, / I went / to the grocery store / to buy milk and bread, / but I left my wallet / at my apartment.
 
+### Teaching Punctuation
+
+Provided audio, student applies punctuation to convey correct meaning.
+
+> A woman without her man is nothing
+> A woman: without her, Man is nothing.
