@@ -50,6 +50,13 @@ ideas from https://www.thoughtco.com/pause-speech-and-writing-1691492 ?
 
 > Last night, / I went / to the grocery store / to buy milk and bread, / but I left my wallet / at my apartment.
 
+> 1. Stonehenge	/ is a prehistoric monument / built of massive stone pillars.		
+> 2. The Great Wall of China / runs east and west / through Northern China.	
+> 3. The pyramids of Egypt / served as tombs / for kings and queens.
+> 4. Mount Fuji, / the highest mountain	in Japan, / is an active volcano.
+
+[Source](https://scholarblogs.emory.edu/elsp505boldt/files/2012/10/8_Thought-groups_2012.pdf)		
+
 ## Teaching Punctuation
 
 Provided audio, student applies punctuation to convey correct meaning.
