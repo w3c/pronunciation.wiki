@@ -35,3 +35,11 @@ A scary or spooky story might also require delays. Often after a chilling though
 
 NOTE: disambiguation where one group gets information the other can't get without pausing/break.
 ideas from https://www.thoughtco.com/pause-speech-and-writing-1691492 ?
+
+## Thought Groups (without punctuation)
+
+> The British left waffles on the Falkland Islands.
+- The left-wing political party of Britain is uncertain about the Falkland Islands.
+- The British people placed breakfast foods on the shores of the Falkland Islands.
+[source](https://tfcs.baruch.cuny.edu/thought-groups/)
+
