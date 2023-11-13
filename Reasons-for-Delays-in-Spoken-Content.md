@@ -44,6 +44,8 @@ ideas from https://www.thoughtco.com/pause-speech-and-writing-1691492 ?
 - The left-wing political party of Britain is uncertain about the Falkland Islands.
 - The British people placed breakfast foods on the shores of the Falkland Islands.
 
+> The British left / waffles on the Falkland Islands.
+
 [source](https://tfcs.baruch.cuny.edu/thought-groups/)
 
 ### Clarity (Time for Processing) and "Natural" (native) Speaker Patterns
