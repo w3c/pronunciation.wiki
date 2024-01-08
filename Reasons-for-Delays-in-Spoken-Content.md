@@ -68,3 +68,6 @@ Provided audio, student applies punctuation to convey correct meaning.
 > A woman: without her, Man is nothing.
 
 NOTE: add examples (and categorize them) from https://www.thoughtco.com/syntactic-ambiguity-grammar-1692179
+
+NOTE: we may need to communicate with AT vendors that the presence of pronunciation info (c/sh)ould be a hint to disable heuristics. This may not be possible in a given architecture. Where heuristics and author pronunciation collide, it could have poor results for some/all AT users. However, that would need to be an opt-in (e.g., Always, Ask first, Never).
+
