@@ -1,0 +1,22 @@
+<script>
+document.pronunciationDict = {
+  "en-US": {
+    "10": {
+      "characters": "1 0",
+      "ordinal": "tenth",
+      "cardinal": "ten"
+    },
+    "λ": {
+      "symbol": "lambda"
+    },
+    "Ω": {
+      "symbol": /oʊˈmeɪɡə/
+    }
+  }
+};
+</script>
+<span aria-pronounce="characters">10</span>
+<span aria-pronounce="ordinal">10</span>
+<span aria-pronounce="cardinal">10</span>
+<span aria-pronounce="symbol">λ</span>
+<span aria-pronounce="symbol">Ω</span>https://github.com/w3c/pronunciation/issues/137930573
